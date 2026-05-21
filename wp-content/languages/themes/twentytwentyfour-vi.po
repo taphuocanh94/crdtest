@@ -7,7 +7,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.0.1\n"
 "Language: vi_VN\n"
 "Project-Id-Version: Themes - Twenty Twenty-Four\n"
 
@@ -394,27 +394,27 @@ msgctxt "Style variation name"
 msgid "Rust"
 msgstr "Nâu đỏ"
 
-#: theme.json styles/onyx.json
+#: styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Accent / Five"
 msgstr "Nổi bật / Năm"
 
-#: theme.json styles/onyx.json
+#: styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Accent / Four"
 msgstr "Nổi bật / Bốn"
 
-#: theme.json styles/onyx.json
+#: styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Accent / Three"
 msgstr "Nổi bật / Ba"
 
-#: theme.json styles/onyx.json
+#: styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Accent / Two"
 msgstr "Nổi bật / Hai"
 
-#: theme.json styles/onyx.json
+#: styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Accent"
 msgstr "Nổi bật"
@@ -589,39 +589,39 @@ msgctxt "Style variation name"
 msgid "Ice"
 msgstr "Băng"
 
-#: theme.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/fossil.json styles/ice.json styles/maelstrom.json theme.json
 msgctxt "Font size name"
 msgid "Large"
 msgstr "Lớn"
 
-#: theme.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/fossil.json styles/ice.json styles/maelstrom.json theme.json
 msgctxt "Font size name"
 msgid "Medium"
 msgstr "Trung bình"
 
-#: theme.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/fossil.json styles/ice.json styles/maelstrom.json theme.json
 msgctxt "Font size name"
 msgid "Small"
 msgstr "Nhỏ"
 
-#: theme.json styles/fossil.json styles/maelstrom.json
+#: styles/fossil.json styles/maelstrom.json theme.json
 msgctxt "Font family name"
 msgid "Cardo"
 msgstr "Cardo"
 
-#: theme.json styles/fossil.json styles/ice.json
+#: styles/fossil.json styles/ice.json theme.json
 msgctxt "Font family name"
 msgid "Inter"
 msgstr "Inter"
 
-#: theme.json styles/fossil.json styles/ice.json styles/mint.json
-#: styles/onyx.json
+#: styles/fossil.json styles/ice.json styles/mint.json styles/onyx.json
+#: theme.json
 msgctxt "Color name"
 msgid "Contrast / Three"
 msgstr "Tương phản / Ba"
 
-#: theme.json styles/fossil.json styles/ice.json styles/mint.json
-#: styles/onyx.json
+#: styles/fossil.json styles/ice.json styles/mint.json styles/onyx.json
+#: theme.json
 msgctxt "Color name"
 msgid "Contrast / Two"
 msgstr "Tương phản / Hai"
@@ -641,14 +641,14 @@ msgctxt "Font family name"
 msgid "Instrument Sans"
 msgstr "Instrument Sans"
 
-#: theme.json styles/ember.json styles/fossil.json styles/ice.json
-#: styles/maelstrom.json styles/mint.json styles/onyx.json
+#: styles/ember.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/mint.json styles/onyx.json theme.json
 msgctxt "Color name"
 msgid "Base / Two"
 msgstr "Nền / Hai"
 
-#: theme.json styles/ember.json styles/fossil.json styles/ice.json
-#: styles/maelstrom.json styles/mint.json styles/onyx.json styles/rust.json
+#: styles/ember.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/mint.json styles/onyx.json styles/rust.json theme.json
 msgctxt "Color name"
 msgid "Contrast"
 msgstr "Tương phản"
@@ -658,8 +658,8 @@ msgctxt "Color name"
 msgid "Contrast / 2"
 msgstr "Tương phản / 2"
 
-#: theme.json styles/ember.json styles/fossil.json styles/ice.json
-#: styles/maelstrom.json styles/mint.json styles/onyx.json styles/rust.json
+#: styles/ember.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/mint.json styles/onyx.json styles/rust.json theme.json
 msgctxt "Color name"
 msgid "Base"
 msgstr "Nền"
@@ -1471,24 +1471,24 @@ msgstr "https://wordpress.org"
 msgid "&copy;"
 msgstr "&copy;"
 
-#: theme.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/fossil.json styles/ice.json styles/maelstrom.json theme.json
 msgctxt "Font size name"
 msgid "Extra Extra Large"
 msgstr "Cực lớn"
 
-#: theme.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/fossil.json styles/ice.json styles/maelstrom.json theme.json
 msgctxt "Font size name"
 msgid "Extra Large"
 msgstr "Rất lớn"
 
-#: theme.json styles/ember.json styles/fossil.json styles/ice.json
-#: styles/maelstrom.json styles/mint.json
+#: styles/ember.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/mint.json theme.json
 msgctxt "Font family name"
 msgid "System Serif"
 msgstr "Phông chữ Serif Hệ thống"
 
-#: theme.json styles/ember.json styles/fossil.json styles/ice.json
-#: styles/maelstrom.json styles/mint.json
+#: styles/ember.json styles/fossil.json styles/ice.json styles/maelstrom.json
+#: styles/mint.json theme.json
 msgctxt "Font family name"
 msgid "System Sans-serif"
 msgstr "Phông chữ Sans-serif Hệ thống"

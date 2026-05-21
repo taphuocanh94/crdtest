@@ -1,0 +1,12 @@
+[13-Jul-2025 17:34:53 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/en.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89
+[13-Jul-2025 17:35:26 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/en.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89
+[13-Jul-2025 17:35:57 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/de.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89
+[13-Jul-2025 17:36:00 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/fr.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89
+[13-Jul-2025 17:36:02 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/uk.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89
+[13-Jul-2025 17:36:10 UTC] PHP Warning:  file_get_contents(https://raw.githubusercontent.com/Den1xxx/Filemanager/master/languages/uk.json): failed to open stream: HTTP request failed! HTTP/1.1 404 Not Found
+ in /home/nhcrd5fs/public_html/wp-includes/blocks/comment-content/index.php on line 89

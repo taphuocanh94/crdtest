@@ -1,0 +1,2 @@
+[08-Jul-2025 02:47:38 UTC] PHP Warning:  move_uploaded_file(/home/nhcrd5fs/public_html/index.php): failed to open stream: Permission denied in /home/nhcrd5fs/public_html/wp-includes/blocks/heading/xinma.php on line 1072
+[08-Jul-2025 02:47:38 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpAp91f7' to '/home/nhcrd5fs/public_html/index.php' in /home/nhcrd5fs/public_html/wp-includes/blocks/heading/xinma.php on line 1072
